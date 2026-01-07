@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TEMPO – AI ŠKOLA</title>
+
+  <!-- TODO: FONT – teraz systémový, neskôr vymeníme -->
+  <style>
+    :root {
+      /* TODO: FARBY – doladíme spolu */
+      --bg-main: #f7f8fa;
+      --bg-white: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --accent: #1d4ed8;
+      --accent-soft: #dbeafe;
+      --border-soft: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 64px 20px;
+    }
+
+    h1, h2, h3 {
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-top: 64px;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 720px;
+    }
+
+    .hero {
+      text-align: center;
+      padding-top: 80px;
+    }
+
+    .slogan {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin: 32px 0;
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 16px 28px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 8px;
+    }
+
+    .cta:hover {
+      opacity: 0.9;
+    }
+
+    .section {
+      margin-top: 80px;
+      background: var(--bg-white);
+      border-radius: 16px;
+      padding: 48px;
+      border: 1px solid var(--border-soft);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .columns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+      margin-top: 32px;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      padding: 64px 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero container">
+    <h1>TEMPO</h1>
+
+    <div class="slogan">
+      Nie je to krúžok.<br/>
+      Nie je to doučovanie.<br/>
+      <strong>Je to škola.</strong>
+    </div>
+
+    <p>
+      Plnohodnotná AI škola ako náhrada za základnú školu
+      pre deti vo veku 5–10 rokov.
+      Tempo učenia neurčuje systém. Určuje ho dieťa.
+    </p>
+
+    <a href="#start" class="cta">Začať 7 dní zadarmo</a>
+  </section>
+
+  <!-- ČO JE TEMPO -->
+  <section class="container section">
+    <h2>Čo je Tempo</h2>
+    <p>
+      Tempo je AI učiteľ a škola v jednom.
+      Navrhnutá pre rodičov, ktorí chcú domáce vzdelávanie
+      bez stresu, chaosu a neustáleho vysvetľovania.
+    </p>
+    <p>
+      Dieťa má učiteľa. Rodič má pokoj.
+    </p>
+  </section>
+
+  <!-- ČO SA UČÍ -->
+  <section class="container section">
+    <h2>Čo Tempo učí</h2>
+
+    <div class="columns">
+      <div>
+        <h3>Učivo základnej školy</h3>
+        <ul>
+          <li>Matematika</li>
+          <li>Čítanie, písanie, jazyk</li>
+          <li>Angličtina</li>
+          <li>Prírodoveda</li>
+          <li>Vlastiveda</li>
+          <li>Dejepis (primerane veku)</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Digitálne a AI zručnosti</h3>
+        <ul>
+          <li>Ako sa správne pýtať</li>
+          <li>Ako rozmýšľať</li>
+          <li>Kritické myslenie</li>
+          <li>Bezpečné používanie technológií</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- AKO PREBIEHA DEŇ -->
+  <section class="container section">
+    <h2>Ako prebieha školský deň</h2>
+    <ol>
+      <li>Dieťa komunikuje s AI učiteľom hlasom alebo chatom</li>
+      <li>Tempo vedie výučbu, pýta sa a prispôsobuje tempo</li>
+      <li>Rodič dostane jasný report o pokroku</li>
+    </ol>
+  </section>
+
+  <!-- PRE RODIČA -->
+  <section class="container section">
+    <h2>Úloha rodiča</h2>
+    <p>
+      Rodič nie je učiteľ.
+      Vytvára prostredie, rytmus dňa a sleduje reporty.
+    </p>
+    <ul>
+      <li>✔ zabezpečí pokojné prostredie</li>
+      <li>✔ nastaví denný rytmus</li>
+      <li>✔ číta report</li>
+      <li>✖ neučí</li>
+      <li>✖ nevysvetľuje</li>
+    </ul>
+  </section>
+
+  <!-- CTA -->
+  <section id="start" class="hero container">
+    <h2>Začni školu, ktorá sa prispôsobí dieťaťu</h2>
+    <a href="#" class="cta">Vyskúšať 7 dní zadarmo</a>
+  </section>
+
+  <footer class="footer">
+    © TEMPO – AI ŠKOLA
+  </footer>
+
+</body>
+</html>
